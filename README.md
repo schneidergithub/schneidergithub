@@ -1,17 +1,13 @@
 ![Aaron Schneider — AI evaluation, test automation, and DevSecOps. A task branches into agent trials and converges for review.](assets/evaluation-trace.svg)
 
-## Current focus: Terminal Bench Science, evaluating frontier LLMs on scientific tasks.
+## Current focus · Terminal-Bench-Science
 
-With **CommonDevOps**, Dr. Ian Miller and I contributed a benchmark task that asks AI agents to reconstruct study-level effect sizes from published research on executive function in major depressive disorder.  
+I co-authored **MDD Executive Function** with Dr. Ian Miller. This Terminal-Bench-Science task evaluates how well frontier AI agents interpret published research.
 
-The challenge: find the right papers, identify eligible comparisons, extract the statistics, and get the math right.
+Can an agent reconstruct a meta-analysis? To do so, it must find the relevant papers, identify eligible comparisons, and calculate each effect size from the published statistics.
 
-The task has been approved and we are currently evaluating results for the upcoming research paper. 
+The task has been approved and we are currently evaluating results for the upcoming research paper.
 
-For more info:  **[https://www.terminal-bench-science.ai](https://www.terminal-bench-science.ai)**
+[Read the task and review discussion](https://github.com/harbor-framework/terminal-bench-science/pull/1513/) · [Watch the task presentation](https://www.youtube.com/watch?v=e26_SSPpOP0) · [About the benchmark](https://www.terminal-bench-science.ai)
 
-**[Explore PR #1513](https://github.com/harbor-framework/terminal-bench-science/pull/1513/) · [Watch the task presentation](https://www.youtube.com/watch?v=e26_SSPpOP0)**
-
-
-
-[Personal Website (WIP)](https://aaronschneider.org) · [LinkedIn](https://www.linkedin.com/in/aarondrewschneider/) · [CommonDevOps on YouTube](https://www.youtube.com/@commondevops)
+[Portfolio](https://aaronschneider.org/) · [LinkedIn](https://www.linkedin.com/in/aarondrewschneider/) · [Common DevOps on YouTube](https://www.youtube.com/@commondevops)
