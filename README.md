@@ -12,4 +12,4 @@
 </tr>
 </table>
 
-![Signed at Dusk — a shooting star touches the A in Aaron Schneider above a sunset ocean, and a soft plum shadow drifts across the opening letters.](assets/signed-at-dusk-starlight.svg)
+![Signed at Dusk — a person in a top hat works on a laptop on the left shore beneath Aaron Schneider’s signature.](https://raw.githubusercontent.com/schneidergithub/schneidergithub/cbc92fcca1a74f3f268ee5a2142b6bdbfffc5cc4/assets/signed-at-dusk-starlight.svg)
