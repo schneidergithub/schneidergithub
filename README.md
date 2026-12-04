@@ -10,7 +10,3 @@ Can an agent reconstruct a meta-analysis? To do so, it must find the relevant pa
 
 <a href="https://www.youtube.com/watch?v=e26_SSPpOP0"><img src="https://i.ytimg.com/vi/e26_SSPpOP0/hqdefault.jpg" width="300" alt="Watch the MDD Executive Function presentation on YouTube"></a><br>
 [Watch the MDD Executive Function presentation](https://www.youtube.com/watch?v=e26_SSPpOP0)
-
-<a href="https://aaronschneider.org/"><img src="assets/footer-portfolio.svg" alt="Portfolio" height="38"></a>
-<a href="https://www.linkedin.com/in/aarondrewschneider/"><img src="assets/footer-linkedin.svg" alt="LinkedIn" height="38"></a>
-<a href="https://www.youtube.com/@commondevops"><img src="assets/footer-youtube.svg" alt="Common DevOps on YouTube" height="38"></a>
