@@ -8,5 +8,4 @@ Can an agent reconstruct a meta-analysis? To do so, it must find the relevant pa
 
 [Read the task and reviews · PR #1513](https://github.com/harbor-framework/terminal-bench-science/pull/1513/) · [Explore Terminal-Bench-Science](https://www.terminal-bench-science.ai/)
 
-<a href="https://www.youtube.com/watch?v=e26_SSPpOP0"><img src="https://i.ytimg.com/vi/e26_SSPpOP0/hqdefault.jpg" width="300" alt="Watch the MDD Executive Function presentation on YouTube"></a><br>
-[Watch the MDD Executive Function presentation](https://www.youtube.com/watch?v=e26_SSPpOP0)
+<a href="https://www.youtube.com/watch?v=e26_SSPpOP0"><img src="https://i.ytimg.com/vi/e26_SSPpOP0/hqdefault.jpg" width="300" alt="Watch the MDD Executive Function presentation on YouTube"></a>
