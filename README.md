@@ -12,4 +12,4 @@
 </tr>
 </table>
 
-![Signed at Dusk — a shooting star touches the A in Aaron Schneider above a sunset ocean, turning the signature blue before it fades back to ivory.](assets/signed-at-dusk-starlight.svg)
+![Signed at Dusk — a shooting star touches the A in Aaron Schneider above a sunset ocean, turning the signature black before it fades back to ivory.](assets/signed-at-dusk-starlight.svg)
