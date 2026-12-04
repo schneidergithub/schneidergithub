@@ -9,3 +9,5 @@ Can an agent reconstruct a meta-analysis? To do so, it must find the relevant pa
 <a href="https://www.youtube.com/watch?v=e26_SSPpOP0"><img src="https://i.ytimg.com/vi/e26_SSPpOP0/hqdefault.jpg" width="300" alt="Watch the MDD Executive Function presentation on YouTube"></a>
 
 [Explore Terminal-Bench-Science](https://www.terminal-bench-science.ai/)
+
+![Signed at Dusk — a shooting star touches the A in Aaron Schneider above a sunset ocean, turning the signature blue before it fades back to ivory.](assets/signed-at-dusk-starlight.svg)
