@@ -6,7 +6,7 @@ With **CommonDevOps**, Dr. Ian Miller and I contributed a benchmark task that as
 
 The challenge: find the right papers, identify eligible comparisons, extract the statistics, and get the math right.
 
-Current status: Approved!  We will be included in Version 1 of the release and associated research paper. 
+The task has been approved and we are currently evaluating results for the upcoming research paper. 
 
 For more info:  **[https://www.terminal-bench-science.ai](https://www.terminal-bench-science.ai)**
 
